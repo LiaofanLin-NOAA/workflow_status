@@ -2,6 +2,13 @@ RRFSv2c Real-Time Experiment Change Log
 ========================================
 
 
+2026-12-02 17 UTC
+-----------------
+- The 'jedivar' task failed after reaching its 25-minute wall-time limit.
+- Increased the wall-time limit from 25 to 40 minutes for both 'jedivar' and 'jedivar_spinup'.
+- The 'jedivar' task succeeded after the change.
+
+
 2026-11-13 09 UTC
 -----------------
 - RRFSv2c cycling was delayed by a GETKF issue in RRFSv2b-EnKF. Ming restarted RRFSv2b at the 2026-11-13 08 UTC cycle.
