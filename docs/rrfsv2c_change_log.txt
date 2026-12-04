@@ -2,6 +2,13 @@ RRFSv2c Real-Time Experiment Change Log
 ========================================
 
 
+2026-12-04 23 UTC
+-----------------
+- Updated 'HYB_ENS_PATH' in 'exp.conus3km_det' to use the shared RRFSv2b ensemble directory.
+  Previous path: /gpfs/f6/bil-fire10-oar/world-shared/mhu/rrfsv2b/RRFSv2b/com/rrfs/v2.1.4
+  New path:      /gpfs/f6/bil-fire10-oar/world-shared/rrfsv2b
+
+
 2026-12-02 17 UTC
 -----------------
 - The 'jedivar' task failed after reaching its 25-minute wall-time limit.
